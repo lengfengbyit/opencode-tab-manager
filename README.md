@@ -25,7 +25,12 @@ opencode plugin add opencode-tab-manager
 ```
 
 ```sh
-# clone straight into the global plugin directory
+# straight from this repository (no npm publish needed)
+opencode plugin add github:lengfengbyit/opencode-tab-manager
+```
+
+```sh
+# or clone into the global plugin directory
 git clone https://github.com/lengfengbyit/opencode-tab-manager \
   ~/.config/opencode/plugins/tab-manager
 ```
